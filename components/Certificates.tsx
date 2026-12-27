@@ -2,12 +2,25 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import { HiExternalLink, HiX } from 'react-icons/hi'
-import { BsCalendar3, BsClock, BsImage } from 'react-icons/bs'
-import { MdVerified } from 'react-icons/md'
+import { BsCalendar3, BsClock,  } from 'react-icons/bs'
+import { MdVerified, MdSchool } from 'react-icons/md'
 import { SiReact, SiNextdotjs, SiTypescript } from 'react-icons/si'
 import { SiAlx } from "react-icons/si";
 
 const certs = [
+  {
+    issuer: 'Egerton University',
+    date: '27 Nov 2026',
+    duration: "Bachelor's Degree",
+    title: 'BSc in Computer Science',
+    desc: 'Undergraduate degree in Computer Science, covering the theory and practice of building reliable software, from core algorithms to databases, networking and modern web development.',
+    skills: ['Algorithms', 'Database Systems', 'Software Engineering', 'Web Development', 'Computer Networks'],
+    accent: '#7B1E2B',
+    accentLight: '#F8E1E4',
+    Icon: MdSchool,
+    // Place this file in your /public/certificates folder
+    certificateImage: '/certificates/degree.jpeg',
+  },
   {
     issuer: 'ALX Africa',
     date: '30 Jun 2025',
@@ -56,8 +69,8 @@ export default function Certificates() {
           <h2 className="section-title">
             My <span className="italic">Certificates</span>
           </h2>
-          <p style={{ color: 'var(--text-muted)', fontSize: 15, maxWidth: 440, margin: '0 auto' }}>
-            Certifications earned through ALX Africa&apos;s rigorous, project-based software engineering programme.
+          <p style={{ color: 'var(--text-muted)', fontSize: 15, maxWidth: 480, margin: '0 auto' }}>
+            My degree from Egerton University, alongside certifications earned through ALX Africa&apos;s rigorous, project-based software engineering programme.
           </p>
         </div>
 

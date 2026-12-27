@@ -155,7 +155,7 @@ export default function Hero() {
               Frontend Developer
             </div>
             <div className="hero-badge hero-badge-2">
-              🎓 CS Graduate · Awaiting Graduation
+              🎓 CS Graduate · 
             </div>
           </div>
 
